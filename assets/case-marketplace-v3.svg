@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 480" role="img"><style>text{font-family:Helvetica,Arial,sans-serif;fill:#172018}.muted{fill:#5c665c}.small{font-size:16px}.label{font-size:18px}.title{font-size:27px;font-weight:500;letter-spacing:-.7px}</style><rect width="760" height="480" fill="#e9eee3"/>
+<rect x="38" y="40" width="684" height="339" rx="18" fill="#fff" stroke="#d6ddcf"/>
+<circle cx="64" cy="65" r="4" fill="#ff4a1c"/><text x="79" y="71" class="small">Store portal</text><text x="697" y="71" text-anchor="end" class="small muted">Illustrative workflow</text>
+<path d="M38 88H722" stroke="#e4e8df"/>
+<g transform="translate(60 111)"><rect width="198" height="242" rx="10" fill="#f3f5ef"/><text x="18" y="34" class="title">Catalogue</text>
+<rect x="18" y="55" width="72" height="68" rx="7" fill="#dce5cf"/><rect x="108" y="55" width="72" height="68" rx="7" fill="#e4dfd2"/>
+<rect x="42" y="70" width="25" height="39" rx="3" fill="#7b8f62"/><path d="M43 76H66" stroke="#f3f5ef"/>
+<rect x="130" y="76" width="29" height="30" rx="3" fill="#9d8b70"/><path d="M131 84H159" stroke="#efe8d9"/>
+<path d="M18 140H88M108 140H178" stroke="#8b9585" stroke-width="4" stroke-linecap="round"/>
+<rect x="18" y="162" width="162" height="57" rx="7" fill="#fff"/><text x="31" y="197" class="label">Products to order</text></g>
+<g transform="translate(281 111)"><rect width="198" height="242" rx="10" fill="#f3f5ef"/><text x="18" y="34" class="title">Order</text>
+<rect x="18" y="55" width="162" height="44" rx="7" fill="#fff"/><rect x="30" y="67" width="20" height="20" rx="4" fill="#dce5cf"/><path d="M64 77H158" stroke="#9ca790" stroke-width="4" stroke-linecap="round"/>
+<rect x="18" y="110" width="162" height="44" rx="7" fill="#fff"/><rect x="30" y="122" width="20" height="20" rx="4" fill="#e4dfd2"/><path d="M64 132H158" stroke="#9ca790" stroke-width="4" stroke-linecap="round"/>
+<rect x="18" y="176" width="162" height="43" rx="22" fill="#c8f31d"/><text x="99" y="204" text-anchor="middle" class="label">Confirm order</text></g>
+<g transform="translate(502 111)"><rect width="198" height="242" rx="10" fill="#f3f5ef"/><text x="18" y="34" class="title">Reorder</text>
+<circle cx="98" cy="110" r="44" fill="#e1e8d7"/><path d="M77 110a22 22 0 1 1 9 17M77 110v-15M77 110h15" fill="none" stroke="#526747" stroke-width="3" stroke-linecap="round"/>
+<rect x="18" y="176" width="162" height="43" rx="22" fill="#172018"/><text x="99" y="204" text-anchor="middle" style="fill:white;font-size:18px">Order again</text></g>
+<text x="62" y="426" class="label">Browse products</text><path d="M242 419H278m-7-6 7 6-7 6" fill="none" stroke="#727d68" stroke-width="2"/>
+<text x="308" y="426" class="label">Place an order</text><path d="M478 419H514m-7-6 7 6-7 6" fill="none" stroke="#727d68" stroke-width="2"/>
+<text x="546" y="426" class="label">Return to reorder</text>
+</svg>
