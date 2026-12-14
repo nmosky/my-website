@@ -3,107 +3,316 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0e0f11">
+  <meta name="theme-color" content="#0d0f0e">
   <title>PT Advisory — Product decisions you can measure.</title>
-  <meta name="description" content="Product consulting for founders and CEOs building AI products and marketplaces. Strategy, validation and embedded product leadership.">
+  <meta name="description" content="Product strategy, validation, and hands-on product leadership for founders and CEOs building AI products and marketplaces.">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="stylesheet" href="styles.css">
   <script src="site.js" defer></script>
 </head>
-<body>
-  <a class="skip-link" href="#main">Skip to content</a>
+<body id="top">
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true" width="0" height="0">
+    <symbol id="arrow" viewBox="0 0 24 24">
+      <path d="M5 19 19 5M5 5h14v14"/>
+    </symbol>
+    <symbol id="close" viewBox="0 0 24 24">
+      <path d="m5 5 14 14M5 19 19 5"/>
+    </symbol>
+    <symbol id="pt" viewBox="0 0 56 42">
+      <path fill-rule="evenodd" d="M1 9h6.8v3.1C9.5 9.7 12 8.4 15.4 8.4c6.9 0 11.4 5.3 11.4 13.3 0 8.2-4.5 13.6-11.4 13.6-3.4 0-6-1.3-7.6-3.6V42H1zm12.8 5.1c-3.9 0-6.2 3-6.2 7.7s2.3 7.8 6.2 7.8 6.1-3 6.1-7.8-2.2-7.7-6.1-7.7Z"/>
+      <path d="M32 2h6.9v7h5.7v5.4h-5.7v11.8c0 2.5.7 3.2 3.2 3.2h2.5v5.2c-1.4.3-2.9.4-4.3.4-5.9 0-8.3-2.1-8.3-7.5V14.4h-4.6V9H32Z"/>
+      <circle cx="51.5" cy="31.4" r="3.9" fill="var(--lime)"/>
+    </symbol>
+  </svg>
+  <a class="skip" href="#main">Skip to content</a>
   <header class="site-header dark">
     <div class="shell header-inner">
-      <a class="brand" href="#top" aria-label="PT Advisory home"><span class="brand-mark">pt<span class="brand-point">.</span></span><span class="brand-name">advisory</span></a>
+      <a class="brand" href="#top" aria-label="PT Advisory home">
+        <svg aria-hidden="true" viewBox="0 0 56 42"><use href="#pt"/></svg>advisory
+      </a>
+      <button type="button" id="menu-toggle" aria-controls="main-nav" aria-expanded="false" aria-label="Open navigation" hidden>
+        <span></span><span></span>
+      </button>
       <nav id="main-nav" aria-label="Main navigation">
         <a href="#work">Selected work</a>
-        <a href="#formats">Ways to work together</a>
-        <button class="button button-dark header-cta" type="button" data-enquire>Discuss your product</button>
+        <a href="#formats">Services</a>
+        <a href="#contact">Contact</a>
       </nav>
+      <a class="button book" href="https://calendly.com/producttrends-info/30min" target="_blank" rel="noopener noreferrer" aria-label="Book a 30-minute call (opens in a new tab)">
+        Book a call <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+      </a>
     </div>
   </header>
+
   <main id="main">
-    <section class="hero-section hero-video-section dark" id="top" aria-labelledby="hero-title">
-      <div class="hero-film" aria-hidden="true"><video id="hero-video" src="assets/team-preview-v6.mp4" poster="assets/team-poster-6.jpg" muted loop playsinline preload="metadata"></video><div class="hero-film-shade"></div><div class="film-brand-panel"><div class="film-brand-scale"><span class="film-brand-unit">pt<span>.</span></span><span class="film-brand-track"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div></div></div>
-      <div class="shell hero hero-reference">
+    <section class="hero dark" aria-labelledby="hero-title">
+      <div class="shell hero-inner">
         <div class="hero-copy">
-          <h1 id="hero-title">Product decisions<br>you can measure<span class="headline-point">.</span></h1>
-          <p class="hero-description">Product strategy, validation and hands-on leadership for founders and CEOs building AI products and marketplaces.</p>
-          <div class="action-group"><button class="button button-lime" type="button" data-enquire>Discuss your product</button><a class="secondary-link" href="#work">See the work <span aria-hidden="true">↓</span></a></div>
+          <h1 id="hero-title">Product decisions<br>you can <em>measure.</em></h1>
+          <p>Product strategy, validation, and hands-on leadership for founders and CEOs building AI products and marketplaces.</p>
+          <div class="actions">
+            <button class="button primary" type="button" data-enquire aria-haspopup="dialog">
+              Discuss your product <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+            </button>
+            <a class="text-link" href="#work">
+              See the work <svg class="icon down" aria-hidden="true"><use href="#arrow"/></svg>
+            </a>
+          </div>
         </div>
-
+        <div class="plot" aria-hidden="true">
+          <img src="assets/contours.webp" alt="" width="1800" height="1200" fetchpriority="high">
+          <svg viewBox="0 0 900 600" preserveAspectRatio="none">
+            <path d="M-20 445C160 352 264 680 415 255S695 625 940 155" pathLength="100" />
+            <circle cx="329" cy="429" r="10"/>
+            <circle cx="516" cy="125" r="10"/>
+            <circle cx="777" cy="309" r="10"/>
+          </svg>
+        </div>
+        <div class="ruler" aria-hidden="true"></div>
       </div>
-      <button class="video-icon-toggle" id="video-toggle" type="button" data-state="paused" aria-label="Play background video"><svg class="video-play-icon" width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5v11l9-5.5z"/></svg><svg class="video-pause-icon" width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><rect x="3" y="2.5" width="3" height="11" rx=".5"/><rect x="10" y="2.5" width="3" height="11" rx=".5"/></svg></button>
     </section>
 
-    <section class="shell work-section" id="work" aria-labelledby="work-title">
-      <div class="section-heading carousel-heading"><div><p class="section-label">Selected engagements</p><h2 id="work-title">The work behind<br>the decisions<span class="headline-point">.</span></h2></div><div class="carousel-controls"><button type="button" class="carousel-arrow" id="case-prev" aria-label="Previous case study" aria-controls="case-viewport" disabled><span aria-hidden="true">‹</span></button><button type="button" class="carousel-arrow" id="case-next" aria-label="Next case study" aria-controls="case-viewport"><span aria-hidden="true">›</span></button></div></div>
-      <div class="case-viewport" id="case-viewport" role="region" aria-roledescription="carousel" aria-label="Selected case studies" tabindex="0">
-        <div class="case-track">
-          <article class="case-slide case-slide-marketplace" role="group" aria-roledescription="slide" aria-label="1 of 2: B2B marketplace">
-            <div class="slide-copy"><p class="slide-category">B2B wholesale marketplace</p><h3>A self-service channel that became a meaningful part of the business.</h3><div class="slide-facts"><div><strong>≈30%</strong><span>of marketplace GMV<br>through the store portal</span></div><div><strong>4<span> months</span></strong><span>from launch<br>to this share of GMV</span></div></div><button class="button slide-cta" type="button" data-case="marketplace" aria-haspopup="dialog">Read the case study <span aria-hidden="true">›</span></button></div>
-            <div class="slide-art"><img class="slide-photo" src="assets/marketplace-photo-v5.webp" alt="" width="1440" height="960" loading="lazy"><div class="slide-art-frame"><img src="assets/case-marketplace-v3.svg" width="760" height="480" alt="Illustrative self-service flow: browse products, place an order and reorder" loading="lazy"></div><span class="slide-art-caption">Illustrative workflow</span></div>
-          </article>
-          <article class="case-slide case-slide-ai" role="group" aria-roledescription="slide" aria-label="2 of 2: Consumer AI">
-            <div class="slide-copy"><p class="slide-category">Consumer generative-AI app</p><h3>A six-month product strategy focused on retention.</h3><div class="slide-facts"><div><strong>D30</strong><span>retention of<br>new paid users</span></div><div><strong>6<span> months</span></strong><span>product strategy<br>and roadmap</span></div></div><button class="button slide-cta" type="button" data-case="ai" aria-haspopup="dialog">Read the case study <span aria-hidden="true">›</span></button></div>
-            <div class="slide-art"><img class="slide-photo" src="assets/consumer-ai-photo-v14.webp" alt="Illustrative photo of a person exploring portrait treatments in a mobile photo app" width="1536" height="1024" loading="lazy"><span class="slide-art-caption">Illustrative product scenario</span></div>
-          </article>
-        </div>
+    <section class="shell work section" id="work" aria-labelledby="work-title">
+      <h2 id="work-title">Selected work</h2>
+      <div class="case-grid">
+        <article class="case">
+          <div class="case-photo">
+            <img src="assets/marketplace-photo-v5.webp" alt="A retailer placing a wholesale order on a tablet" width="1440" height="960" loading="lazy">
+            <span class="tag">B2B marketplace</span>
+            <span class="case-arrow"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></span>
+          </div>
+          <h3>Self-service ordering for retailers</h3>
+          <p>Within four months of launch, the new store portal handled about 30% of the marketplace’s gross merchandise value.</p>
+          <button class="text-link" type="button" data-case="marketplace" aria-haspopup="dialog" aria-label="Read the B2B marketplace case study">
+            Read case study <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+          </button>
+        </article>
+        <article class="case">
+          <div class="case-photo">
+            <img src="assets/consumer-ai-photo-v14.webp" alt="A customer trying portrait styles in a mobile photo app" width="1536" height="1024" loading="lazy">
+            <span class="tag">Consumer AI</span>
+            <span class="case-arrow"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></span>
+          </div>
+          <h3>Keeping new subscribers engaged</h3>
+          <p>We built a six-month roadmap to help an AI photo app keep new paying users active through day 30.</p>
+          <button class="text-link" type="button" data-case="ai" aria-haspopup="dialog" aria-label="Read the consumer AI case study">
+            Read case study <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+          </button>
+        </article>
       </div>
-      <div class="carousel-footer"><div class="carousel-dots" aria-label="Choose a case study"><button type="button" data-slide="0" aria-label="Show marketplace case" aria-current="true"></button><button type="button" data-slide="1" aria-label="Show consumer AI case" aria-current="false"></button></div></div><p class="sr-only" id="case-announcement" role="status">Case 1 of 2: B2B marketplace.</p>
     </section>
 
-    <aside class="shell client-quote" id="testimonial" aria-label="Client perspective">
-      <figure><span class="quote-mark" aria-hidden="true">“</span><p class="quote-label">Client perspective</p><blockquote>“Few product managers I have worked with understand a business as quickly and deliver results as fast.”</blockquote><figcaption><strong>Founder and CEO</strong><span>Consumer generative-AI company</span></figcaption></figure>
+    <aside class="testimonial" id="testimonial" aria-label="Client perspective">
+      <figure class="shell">
+        <blockquote>“Few product managers I have worked with understand a business as quickly and deliver results as fast.”</blockquote>
+        <figcaption><strong>Founder and CEO</strong> <span>Consumer generative-AI company</span></figcaption>
+      </figure>
     </aside>
 
-    <section class="formats-section" id="formats" aria-labelledby="formats-title">
-      <div class="shell">
-        <div class="section-heading formats-heading"><h2 id="formats-title">Ways to work<br>together<span class="headline-point">.</span></h2><p>Start with a question.<br>Choose the involvement you need.</p></div>
-        <div class="format-layout">
-          <div class="format-choices" role="tablist" aria-label="Ways to work together" aria-orientation="vertical">
-            <div class="format-item" data-format-item="diagnostic"><button class="format-tab" id="tab-diagnostic" type="button" role="tab" aria-selected="true" aria-controls="format-panel" data-format="diagnostic"><span class="format-topline"><span class="format-number">01</span><span class="format-tab-title">Product diagnostic</span><span class="format-tab-symbol" aria-hidden="true">−</span></span><span class="format-tab-summary">Before committing to a new roadmap.</span></button></div>
-            <div class="format-item" data-format-item="validation"><button class="format-tab" id="tab-validation" type="button" role="tab" tabindex="-1" aria-selected="false" aria-controls="format-panel" data-format="validation"><span class="format-topline"><span class="format-number">02</span><span class="format-tab-title">Strategy &amp; validation</span><span class="format-tab-symbol" aria-hidden="true">+</span></span><span class="format-tab-summary">When the next bet needs a test.</span></button></div>
-            <div class="format-item" data-format-item="embedded"><button class="format-tab" id="tab-embedded" type="button" role="tab" tabindex="-1" aria-selected="false" aria-controls="format-panel" data-format="embedded"><span class="format-topline"><span class="format-number">03</span><span class="format-tab-title">Embedded leadership</span><span class="format-tab-symbol" aria-hidden="true">+</span></span><span class="format-tab-summary">When direction needs hands-on ownership.</span></button></div>
+    <section class="shell services section" id="formats" aria-labelledby="formats-title">
+      <h2 id="formats-title">Ways to work together</h2>
+      <details open>
+        <summary>
+          <span class="index">01</span>
+          <span>Product diagnostic</span>
+          <span class="plus" aria-hidden="true"></span>
+        </summary>
+        <div class="service-content">
+          <div>
+            <h3>Where are we losing customers?</h3>
+            <p>Before you commit to a new roadmap, we review how people start using your product, what brings them back, and when they pay. You get a written diagnosis with the most important fixes ranked first.</p>
+            <button class="text-link" type="button" data-enquire data-service="Product diagnostic" aria-haspopup="dialog">
+              Discuss a diagnostic <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+            </button>
           </div>
-          <div id="format-panel" class="format-panel" role="tabpanel" aria-labelledby="tab-diagnostic" tabindex="0">
-            <div id="output-preview" class="output-preview"></div>
-            <div class="format-panel-copy"><p class="output-label">You leave with</p><h3 id="format-output">A written diagnosis and ranked priorities.</h3><p id="format-description">Evidence, gaps and recommended next steps in one product review.</p><button id="format-cta" class="text-button" type="button" data-enquire data-service="Product diagnostic">Discuss a diagnostic</button></div>
+          <div class="sample">
+            <h4>Product review <small>Sample</small></h4>
+            <dl>
+              <div><dt>Activation</dt><dd>Where do first sessions end?</dd></div>
+              <div><dt>Retention</dt><dd>Which users come back?</dd></div>
+              <div><dt>Monetization</dt><dd>What leads to a paid plan?</dd></div>
+            </dl>
           </div>
         </div>
-        <p class="formats-footnote">Scope, timing and fees are agreed before we start.</p>
-      </div>
+      </details>
+
+      <details>
+        <summary>
+          <span class="index">02</span>
+          <span>Strategy &amp; validation</span>
+          <span class="plus" aria-hidden="true"></span>
+        </summary>
+        <div class="service-content">
+          <div>
+            <h3>Is the next idea worth building?</h3>
+            <p>We identify the assumption that matters most and design a small test around it. You get a set of priorities, experiment briefs, and criteria for deciding whether to invest further.</p>
+            <button class="text-link" type="button" data-enquire data-service="Strategy &amp; validation" aria-haspopup="dialog">
+              Discuss validation <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+            </button>
+          </div>
+          <div class="sample">
+            <h4>Validation plan <small>Sample</small></h4>
+            <dl>
+              <div><dt>Hypothesis</dt><dd>Stores want faster reordering.</dd></div>
+              <div><dt>Test</dt><dd>Try a reorder prototype with buyers.</dd></div>
+              <div><dt>Decision</dt><dd>Compare completion time and errors.</dd></div>
+            </dl>
+          </div>
+        </div>
+      </details>
+
+      <details>
+        <summary>
+          <span class="index">03</span>
+          <span>Embedded leadership</span>
+          <span class="plus" aria-hidden="true"></span>
+        </summary>
+        <div class="service-content">
+          <div>
+            <h3>Who will lead the work?</h3>
+            <p>We join your team to set priorities, guide delivery, and review experiments. Your team gets a product plan with a named owner for each decision and a schedule for reviewing results.</p>
+            <button class="text-link" type="button" data-enquire data-service="Embedded leadership" aria-haspopup="dialog">
+              Discuss embedded leadership <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+            </button>
+          </div>
+          <div class="sample">
+            <h4>Decision board <small>Sample</small></h4>
+            <dl>
+              <div><dt>Set priorities</dt><dd>Founder and product lead</dd></div>
+              <div><dt>Launch test</dt><dd>Product and engineering</dd></div>
+              <div><dt>Review results</dt><dd>Product and analytics</dd></div>
+            </dl>
+          </div>
+        </div>
+      </details>
+      <p class="scope">We agree on scope, timing, and fees before we start.</p>
     </section>
 
-    <section class="shell contact-section dark" id="contact" aria-labelledby="contact-title">
-      <div><h2 id="contact-title">What are you<br>working through<span class="headline-point">?</span></h2><p>Bring the product question. We’ll work out the right scope together.</p></div>
-      <button class="contact-button" type="button" data-enquire><span>Let’s talk</span><span aria-hidden="true">↗</span></button>
+    <section class="contact dark" id="contact" aria-labelledby="contact-title">
+      <div class="shell">
+        <div class="ruler" aria-hidden="true"></div>
+        <h2 id="contact-title">What do you need<br>to <em>decide?</em></h2>
+        <div class="actions">
+          <button class="button primary" type="button" data-enquire aria-haspopup="dialog">
+            Let’s talk <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+          </button>
+          <a class="text-link" href="mailto:info@producttrends.io">info@producttrends.io</a>
+        </div>
+      </div>
     </section>
   </main>
   <footer class="site-footer dark">
-    <div class="shell footer-inner"><a class="brand footer-brand" href="#top" aria-label="PT Advisory home"><span class="brand-mark">pt<span class="brand-point">.</span></span><span class="brand-name">advisory</span></a><p>© Product Trends LLC</p><a href="#work">Back to the work</a></div>
+    <div class="shell">
+      <a class="brand" href="#top" aria-label="PT Advisory home">
+        <svg aria-hidden="true" viewBox="0 0 56 42"><use href="#pt"/></svg>advisory
+      </a>
+      <p>© Product Trends LLC</p>
+      <a class="text-link" href="#top">Back to top <svg class="icon up" aria-hidden="true"><use href="#arrow"/></svg></a>
+    </div>
   </footer>
 
-  <dialog class="case-dialog" id="case-dialog" aria-labelledby="case-dialog-title">
-    <div class="dialog-frame">
-      <button class="dialog-close" type="button" data-close autofocus aria-label="Close case study">Close <span aria-hidden="true">×</span></button>
-      <img id="case-dialog-image" class="case-dialog-image" src="assets/marketplace-photo-v5.webp" alt="Illustrative customer-use scenario" width="1440" height="960">
-      <div class="case-dialog-copy"><p class="dialog-kicker" id="case-dialog-context"></p><h2 id="case-dialog-title"></h2><div id="case-dialog-body"></div><button type="button" class="button button-dark case-enquire" id="case-enquire">Discuss a similar question</button><p class="dialog-image-note">Illustrative imagery, not a photograph of a client engagement.</p></div>
-    </div>
+  <dialog id="case-marketplace" class="case-dialog" aria-labelledby="marketplace-title">
+    <button type="button" class="close" aria-label="Close case study" data-close autofocus>
+      <svg class="icon" aria-hidden="true"><use href="#close"/></svg>
+    </button>
+    <article class="dialog-scroll">
+      <img class="cover" src="assets/marketplace-photo-v5.webp" alt="" width="1440" height="960" loading="lazy">
+      <div class="dialog-copy">
+        <p class="kicker">B2B wholesale marketplace</p>
+        <h2 id="marketplace-title">Self-service ordering for retailers</h2>
+        <h3>The work</h3>
+        <p>We joined a venture-backed wholesale marketplace as its embedded product lead. The store portal let retailers browse the catalog, place orders, and restock on their own.</p>
+        <p>Alongside the store portal, we worked on an AI selling assistant for reps and a way for them to verify shelf placement using photos.</p>
+        <img class="workflow" src="assets/case-marketplace-v3.svg" alt="Illustrative store portal showing the steps to browse, place an order, and reorder" width="760" height="480" loading="lazy">
+        <h3>How retailers used the portal</h3>
+        <p class="highlight">Within four months of launch, the portal handled roughly 30% of the marketplace’s gross merchandise value (GMV).</p>
+        <p>The 30% figure measures the portal’s share of sales. Its impact on overall GMV growth would require a separate analysis.</p>
+        <figure>
+          <blockquote>“…synthesizing the needs of three distinct marketplace participants — brands, sales representatives, and retailers — into a unified product strategy that improves efficiency across the entire wholesale ecosystem.”</blockquote>
+          <figcaption>Co-Founder and CTO, B2B wholesale marketplace</figcaption>
+        </figure>
+        <button class="button solid" type="button" data-enquire aria-haspopup="dialog">
+          Discuss a similar question <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+        </button>
+        <p class="fine-print">The photo and workflow illustrate the product scenario.</p>
+      </div>
+    </article>
   </dialog>
 
-  <dialog class="enquiry-dialog" id="enquiry-dialog" aria-labelledby="enquiry-title">
-    <div class="enquiry-frame">
-      <button class="dialog-close" type="button" data-close autofocus aria-label="Close enquiry">Close <span aria-hidden="true">×</span></button>
-      <p class="dialog-kicker">Start a conversation</p><h2 id="enquiry-title">What’s the product question?</h2><p class="enquiry-intro">Tell us what you’re working on and what needs to change.</p>
-      <div class="contact-options"><a class="button button-dark" href="https://calendly.com/producttrends-info/30min" target="_blank" rel="noopener noreferrer">Book a 30-minute call <span aria-hidden="true">↗</span></a><a href="mailto:info@producttrends.io">info@producttrends.io</a></div>
-      <form id="enquiry-form" novalidate>
-        <div class="field-row"><div class="field"><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required aria-describedby="name-error"><p class="field-error" id="name-error"></p></div><div class="field"><label for="email">Work email</label><input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error"><p class="field-error" id="email-error"></p></div></div>
-        <div class="field"><label for="service">How can we help?</label><select id="service" name="service"><option>Not sure yet</option><option>Product diagnostic</option><option>Strategy &amp; validation</option><option>Embedded leadership</option></select></div>
-        <div class="field"><label for="decision">What do you need to decide?</label><textarea id="decision" name="decision" rows="4" required aria-describedby="decision-error" placeholder="The product, the problem and what you’ve tried."></textarea><p class="field-error" id="decision-error"></p></div>
-        <button class="button button-dark form-submit" type="submit">Open email draft</button>
-        <p class="demo-note">Opens your email app. Review the draft and send it to <a href="mailto:info@producttrends.io">info@producttrends.io</a>.</p><p class="form-status" id="form-status" role="status"></p>
-      </form>
+  <dialog id="case-ai" class="case-dialog" aria-labelledby="ai-title">
+    <button type="button" class="close" aria-label="Close case study" data-close autofocus>
+      <svg class="icon" aria-hidden="true"><use href="#close"/></svg>
+    </button>
+    <article class="dialog-scroll">
+      <img class="cover" src="assets/consumer-ai-photo-v14.webp" alt="" width="1536" height="1024" loading="lazy">
+      <div class="dialog-copy">
+        <p class="kicker">Consumer generative AI</p>
+        <h2 id="ai-title">Keeping new subscribers engaged</h2>
+        <h3>The question</h3>
+        <p>What would bring new paying users back to an AI photo app a month after they subscribed? The company already had more than $50 million in annual recurring revenue when the engagement began.</p>
+        <h3>The work</h3>
+        <p>We reviewed retention, monetization, and positioning to decide what the team should test next. One recommendation was to feature trending content on the home screen so returning users would have something new to try.</p>
+        <h3>The recommendation</h3>
+        <p class="highlight">We delivered a six-month product roadmap with day-30 retention of new paying users as the primary measure of success.</p>
+        <figure>
+          <blockquote>“Few product managers I have worked with understand a business as quickly and deliver results as fast.”</blockquote>
+          <figcaption>Founder and CEO, consumer generative-AI company</figcaption>
+        </figure>
+        <button class="button solid" type="button" data-enquire aria-haspopup="dialog">
+          Discuss a similar question <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+        </button>
+        <p class="fine-print">The photo illustrates the product scenario.</p>
+      </div>
+    </article>
+  </dialog>
+
+  <dialog id="enquiry" aria-labelledby="enquiry-title">
+    <button type="button" class="close" aria-label="Close enquiry" data-close autofocus>
+      <svg class="icon" aria-hidden="true"><use href="#close"/></svg>
+    </button>
+    <div class="dialog-scroll">
+      <div class="dialog-copy">
+        <p class="kicker">Get in touch</p>
+        <h2 id="enquiry-title">What’s the product question?</h2>
+        <div class="contact-options">
+          <a class="text-link" href="https://calendly.com/producttrends-info/30min" target="_blank" rel="noopener noreferrer">
+            Book a 30-minute call <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+          </a>
+          <a href="mailto:info@producttrends.io">info@producttrends.io</a>
+        </div>
+        <form id="enquiry-form" novalidate>
+          <div class="field-row">
+            <div class="field">
+              <label for="name">Your name</label>
+              <input id="name" name="name" autocomplete="name" required aria-describedby="name-error">
+              <p class="error" id="name-error"></p>
+            </div>
+            <div class="field">
+              <label for="email">Work email</label>
+              <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error">
+              <p class="error" id="email-error"></p>
+            </div>
+          </div>
+          <div class="field">
+            <label for="service">How can we help?</label>
+            <select id="service" name="service">
+              <option>Not sure yet</option>
+              <option>Product diagnostic</option>
+              <option>Strategy &amp; validation</option>
+              <option>Embedded leadership</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="decision">What do you need to decide?</label>
+            <textarea id="decision" name="decision" rows="3" required aria-describedby="decision-error" placeholder="Tell us about the product and what you’ve tried."></textarea>
+            <p class="error" id="decision-error"></p>
+          </div>
+          <button class="button solid" type="submit">
+            Open email draft <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+          </button>
+          <p class="fine-print" id="form-status" role="status">Review and send your message in your email app.</p>
+        </form>
+      </div>
     </div>
   </dialog>
 </body>
